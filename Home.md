@@ -34,7 +34,7 @@ Available properties are: Host, Hostname, Port, Username, Password, Destination 
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
 
 ## Available provider
-* HornetQ 2.2.x (hornet
+* HornetQ 2.2.x (hornetq-2.2)
 
 ## Planned provider
 * ActiveMQ
