@@ -31,9 +31,16 @@ The direct notation is `provider://[username[:password]@]host[:port][/destinatio
 * -version  _/ Prints the version_
 
 # .plunger file
-plunger makes use of a file `~/.plunger` when available. It is comparable with the ~/.ssh/config file. Targets can be predefined for easier access with multiple aliases.
+plunger makes use of a file `~/.plunger` when available. It is comparable with the ~/.ssh/config file. Targets can be predefined for easier access with aliases. You can asign multiple aliases to a target.
 
-Available properties are: Host, Hostname, Port, Username, Password, Destination (May change soon)
+Available properties are `Alias` and `Target`
+
+Simple example:
+
+    Alias local lo
+    Target hornetq://username:password@localhost:5445/queue.test
+
+So instead of writing eg. `pls hornetq://username:password@localhost:5445/queue.test` you can simply write `pls local` or `pls lo`. You also can override elements such as the destination, eg. `pls local/queue.other`
 
 # Provider
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
