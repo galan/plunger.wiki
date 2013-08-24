@@ -45,7 +45,7 @@ So instead of writing eg. `pls hornetq://username:password@localhost:5445/queue.
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
 
 ## Available provider
-* JBoss HornetQ >= 2.2.5 (provider protocol: hornetq)
-* Apache ActiveMQ >= 5.8 (provider protocol: amq)
+* JBoss HornetQ >= 2.2.5 (provider protocol-name: hornetq)
+* Apache ActiveMQ >= 5.8.0 (provider protocol-name: amq)
 
 Other provides are planned, take a look at the [issue-list](https://github.com/d8bitr/plunger/issues?state=open).
