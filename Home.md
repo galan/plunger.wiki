@@ -14,7 +14,8 @@ Basic usage is:
 
 You can always use `--help` to see the common arguments or, when given, the command-specific arguments.
 
-**(!)** There are shortcuts for the commands, so instead of writing eg. `plunger target -C ls -rv` you can simply write `pls target -rv`. The name of the shortcut is `p<Command>`.
+## Shortcuts
+There is a shortcut for each command, so instead of writing eg. `plunger <target> -C ls -rv` you can simply write `pls <target> -rv`. The name of the shortcut is `p<Command>`.
 
 ## Target
 The target is an uri that represents the message broker. You can either pass a target directly, or an alias for easier usage in the `.plunger`file (see below).
