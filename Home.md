@@ -12,17 +12,14 @@ It is written in Java 7, and provides convenience scripts for bash.
 Basic usage is:
 `plunger <target> [options]`
 
+You can always use `--help` to see the common arguments or, when given, the command-specific arguments.
+
 **(!)** There are shortcuts for the commands, so instead of writing eg. `plunger target -C ls -rv` you can simply write `pls target -rv`. The name of the shortcut is `p<Command>`.
 
 ## Target
 The target is an uri that represents the message broker. You can either pass a target directly, or an alias for easier usage in the `.plunger`file (see below).
 
-The direct notation is `provider://[username[:password]@]host[:port]`
-
-# .plunger file
-plunger makes use of a file `~/.plunger` when available. It is comparable with the ~/.ssh/config file. Targets used can be predefine for easier access.
-
-Available properties are: Host, Hostname, Port, Username, Password, Destination (May change soon)
+The direct notation is `provider://[username[:password]@]host[:port][/destination]`
 
 ## Common arguments
 * -C,--command \<arg>  _/ The command to execute against the target_
@@ -32,18 +29,16 @@ Available properties are: Host, Hostname, Port, Username, Password, Destination 
 * -v,--verbose  _/ Verbose mode. Causes plunger to print debugging messages about its progress._
 * -version  _/ Prints the version_
 
+# .plunger file
+plunger makes use of a file `~/.plunger` when available. It is comparable with the ~/.ssh/config file. Targets can be predefined for easier access with multiple aliases.
+
+Available properties are: Host, Hostname, Port, Username, Password, Destination (May change soon)
+
 # Provider
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
 
 ## Available provider
-* HornetQ 2.2.x (hornetq-2.2)
+* JBoss HornetQ >= 2.2.5 (provider protocol: hornetq)
+* Apache ActiveMQ >= 5.8 (provider protocol: amq)
 
-## Planned provider
-* ActiveMQ
-* STOMP
-* AMQP
-* Mail POP
-* Mail IMAP
-
-# Requirements
-* Java 7
+Other provides are planned, take a look at the [issue-list](https://github.com/d8bitr/plunger/issues?state=open).
