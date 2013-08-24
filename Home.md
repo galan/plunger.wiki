@@ -17,7 +17,6 @@ You can always use `--help` to see the common arguments or, when given, the comm
 ## Common arguments
 * -C,--command \<arg>  _/ The command to execute against the target_
 * -colors \<arg>  _/ Highlights the output_
-* -d,--destination <arg>  _/ Selects the queue or topic, has to start with 'queue.' or 'topic.'_
 * -h,--help  _/ Print program usage_
 * -v,--verbose  _/ Verbose mode. Causes plunger to print debugging messages about its progress._
 * -version  _/ Prints the version_
