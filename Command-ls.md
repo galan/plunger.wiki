@@ -1,6 +1,27 @@
-# Command
+With the command `ls` you can list all available destinations of the message-provider. Additional information such as number of the consumers and messages are displayed.
+
+# Syntax
 `pls <target> [options]`
-(short for `plunger -C ls <target> [options]`)
+(short for `plunger <target> -C ls [options]`)
+
+# Example output
+
+List all available destinations (normally colored)
+
+    $ pls target
+    queue.application-events (1/82)
+    queue.application-failover (0/0)
+    queue.dlq (0/0)
+    queue.tasks (4/904)
+    queue.testing (temporary) (0/50)
+    topic.monitoring-events (0/0)
+
+List all destinations with messages that are durable
+
+    $ pls target -mt
+    queue.application-events (1/82)
+    queue.tasks (4/904)
+
 
 # Command line arguments
 * -c,--consumer  _/ Only show destinations with consumers_
@@ -8,5 +29,4 @@
 * -m,--messages  _/ When set, only show destinations with messages._
 * -p,--persistent  _/ When set, filter persistent (durable) destinations._
 * -t,--temporary  _/ When set, filter temporary destinations._
-
 
