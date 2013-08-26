@@ -24,9 +24,11 @@ List all destinations with messages that are durable
 
 
 # Command line arguments
+Available via `pls --help`
+
 * -c,--consumer  _/ Only show destinations with consumers_
 * -i,--informations  _/ When set, additional informations (like counters) are omitted._
-* -m,--messages  _/ When set, only show destinations with messages._
-* -p,--persistent  _/ When set, filter persistent (durable) destinations._
-* -t,--temporary  _/ When set, filter temporary destinations._
+* -m,--messages  _/ Only show destinations with messages._
+* -p,--persistent  _/ Filters temporary destinations._
+* -t,--temporary  _/ Filter persistent (durable) destinations._
 
