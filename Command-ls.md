@@ -30,5 +30,5 @@ Available via `pls --help`
 * -i,--informations  _/ When set, additional informations (like counters) are omitted._
 * -m,--messages  _/ Only show destinations with messages._
 * -p,--persistent  _/ Filters temporary destinations._
-* -t,--temporary  _/ Filter persistent (durable) destinations._
+* -t,--temporary  _/ Filters persistent (durable) destinations._
 
