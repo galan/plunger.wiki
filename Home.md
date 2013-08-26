@@ -39,7 +39,9 @@ Simple example:
     Alias local lo
     Target hornetq://username:password@localhost:5445/queue.test
 
-So instead of writing eg. `pls hornetq://username:password@localhost:5445/queue.test` you can simply write `pls local` or `pls lo`. You also can override elements such as the destination, eg. `pls local/queue.other`
+So instead of writing eg. `pls hornetq://username:password@localhost:5445/queue.test` you can simply write `pls local` or `pls lo`. You also can override elements such as the destination, eg. `pls local/queue.other`.
+
+Note: When a destination is predefined, and you want to show all queues with `pls`, simply erase the destination by appending a slash like eg. `pls local/`.
 
 # Provider
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
