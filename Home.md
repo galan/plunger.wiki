@@ -1,4 +1,4 @@
-Plunger is a simple messaging client for the shell. It will closely follow the principles of *nix programs that allow chaining by piping output from one program to another. The output should be readable by humans, textual, but also usable for further processing.
+Plunger is a simple messaging client for the shell. It will closely follow the principles of *nix programs that allow chaining by piping output from one program to another. The output is readable by humans, textual, but also usable for further processing and manipulation.
 
 It is written in Java 7, and provides convenience scripts for bash.
 
