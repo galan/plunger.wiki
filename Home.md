@@ -47,7 +47,7 @@ Note: When a destination is predefined, and you want to show all queues with `pl
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
 
 ## Available provider
-* JBoss HornetQ >= 2.2.5 (provider protocol-name: hornetq)
-* Apache ActiveMQ >= 5.8.0 (provider protocol-name: amq)
+* JBoss HornetQ ([[setup|JBoss HornetQ setup]]) >= 2.2.5 -- protocol-name: hornetq
+* Apache ActiveMQ ([[setup|Apache ActiveMQ setup]]) >= 5.8.0 -- protocol-name: amq
 
 Other provides are planned, take a look at the [issue-list](https://github.com/d8bitr/plunger/issues?state=open).
