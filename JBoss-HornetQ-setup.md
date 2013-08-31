@@ -9,16 +9,11 @@ Add to the `<security-settings>` section a new element:
 Also the permissions createNonDurableQueue, deleteNonDurableQueue, consume and send should have the role assigned, eg:
 
     <security-setting match="#">
-        <permission type="createDurableQueue" roles="operator"/>
-        <permission type="deleteDurableQueue" roles="operator"/>
         <permission type="createNonDurableQueue" roles="operator"/>
         <permission type="deleteNonDurableQueue" roles="operator"/>
         <permission type="consume" roles="operator"/>
         <permission type="send" roles="operator"/>
     </security-setting>
-
-
-
 
 The role `operator` has to match a role you defined in the `hornetq-users.xml`file, eg:
 
@@ -26,6 +21,6 @@ The role `operator` has to match a role you defined in the `hornetq-users.xml`fi
         <role name="operator" />
     </user>
 
-After this you might issue a ls command via:
+After this you can issue a ls command via:
 
     pls hornetq://user:user123@localhost:5445
