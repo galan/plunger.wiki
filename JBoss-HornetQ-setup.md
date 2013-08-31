@@ -1,12 +1,12 @@
-You can use the commands cat and put without any modifications. To enable ls and count you need to configure a permission in the `hornetq-configuration.xml` file.
+You can use the commands `cat` and `put` without any modifications. To enable `ls and `count` you need to configure a permission in the `hornetq-configuration.xml` file.
 
-Add to the `<security-settings>` section a new element:
+Add a new element to the `<security-settings>` section:
 
     <security-setting match="jms.queue.hornetq.management">
         <permission type="manage" roles="operator" />
     </security-setting>
 
-Also the permissions createNonDurableQueue, deleteNonDurableQueue, consume and send should have the role assigned, eg:
+You should also asign the permissions _createNonDurableQueue_, _deleteNonDurableQueue_, _consume_ and _send_ to the role, eg:
 
     <security-setting match="#">
         <permission type="createNonDurableQueue" roles="operator"/>
