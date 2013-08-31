@@ -51,3 +51,6 @@ Plunger is messaging system agnostic, any message broker can be added. To do thi
 * Apache ActiveMQ ([[setup|Apache ActiveMQ setup]]) >= 5.8.0 -- protocol-name: amq
 
 Other provides are planned, take a look at the [issue-list](https://github.com/d8bitr/plunger/issues?state=open).
+
+# Building sources
+See [[Building plunger]]
