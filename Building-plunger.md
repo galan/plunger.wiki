@@ -6,6 +6,6 @@
 
 # Process
 
-# Clone plunger via git
-# Call `plunger-support/install.sh`
+1. Clone plunger via git
+1. Call `plunger-support/install.sh`
 
