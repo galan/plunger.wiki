@@ -2,7 +2,6 @@ You can use the commands cat and put without any modifications. To enable ls and
 
 Add to the `<security-settings>` section a new element:
 
-    <!-- users with the admin role will be allowed to manage HornetQ using management messages -->
     <security-setting match="jms.queue.hornetq.management">
         <permission type="manage" roles="operator" />
     </security-setting>
