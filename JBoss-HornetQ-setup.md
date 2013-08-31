@@ -7,7 +7,7 @@ Add to the `<security-settings>` section a new element:
         <permission type="manage" roles="operator" />
     </security-setting>
 
-Also the permissions `createNonDurableQueue, deleteNonDurableQueue, consume and send should have the role assigned, eg:
+Also the permissions createNonDurableQueue, deleteNonDurableQueue, consume and send should have the role assigned, eg:
 
     <security-setting match="#">
         <permission type="createDurableQueue" roles="operator"/>
