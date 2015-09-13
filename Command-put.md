@@ -31,4 +31,4 @@ Available via `pput --help`
 * -p,--priority <arg>  _/ Priority._
 * -s,--skip  _/ skip lines with errors._
 * -t,--ttl <arg>  _/ Time to live, see documentation for format._
-
+* -r,--routingkey <arg> _/ Routingkey (AMQP)_
