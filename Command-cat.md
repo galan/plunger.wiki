@@ -30,4 +30,4 @@ Available via `pcat --help`
 * -n,--limit <arg>  _/ Limits the messages to the first n elements in a queue or received by a topic._
 * -p,--properties  _/ When set, the properties will be omitted._
 * -r,--remove  _/ Read messages will also be removed from the queue._
-* -s,--selector <arg>  _/ selector to filter the targets result._
+* -s,--selector <arg>  _/ selector to filter the targets result. (JMS)_
