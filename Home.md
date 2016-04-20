@@ -29,19 +29,26 @@ The target is an uri that represents the message broker. You can either pass a t
 
 The direct notation is `provider://[username[:password]@]host[:port][/destination]`
 
-# .plunger file
-plunger makes use of a file `~/.plunger` when available. It is comparable with the ~/.ssh/config file. Targets can be predefined for easier access with aliases. You can asign multiple aliases to a target.
+# Configuration file
+plunger makes use of a configuration file, when available. It is comparable with the ~/.ssh/config file. Targets can be predefined for easier access with aliases. You can asign multiple aliases to a target.
 
+## Location
+The configuration file will be selected in the following order:
+* `$XDG_CONFIG_HOME/plunger/target`
+* `$HOME/.config/plunger/target`
+* `$HOME/.plunger`
+
+## Syntax
 Available properties are `Alias` and `Target`
 
 Simple example:
 
-    Alias local lo
+    Alias local hq
     Target hornetq://username:password@localhost:5445/queue.test
 
-So instead of writing eg. `pls hornetq://username:password@localhost:5445/queue.test` you can simply write `pls local` or `pls lo`. You also can override elements such as the destination, eg. `pls local/queue.other`.
+So instead of writing eg. `pls hornetq://username:password@localhost:5445/queue.test` you can simply write `pls local` or `pls hq`. You also can override elements such as the destination, eg. `pls hq/queue.other`.
 
-Note: When a destination is predefined, and you want to show all queues with `pls`, simply erase the destination by appending a slash like eg. `pls local/`.
+Note: When a destination is predefined, and you want to show all queues with `pls`, simply erase the destination by appending a slash like eg. `pls hq/`.
 
 # Provider
 Plunger is messaging system agnostic, any message broker can be added. To do this, you have to implement the CommandProvider interface as SPI.
@@ -49,6 +56,7 @@ Plunger is messaging system agnostic, any message broker can be added. To do thi
 ## Available provider
 * JBoss HornetQ ([[setup|JBoss HornetQ setup]]) >= 2.2.5 -- protocol-name: hornetq
 * Apache ActiveMQ ([[setup|Apache ActiveMQ setup]]) >= 5.8.0 -- protocol-name: amq
+* RabbitMQ ([[setup|RabbitMQ setup]]) >= 3.5.x -- protocol-name: rabbitmq
 
 Other provides are planned, take a look at the [issue-list](https://github.com/d8bitr/plunger/issues?state=open).
 
